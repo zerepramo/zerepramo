@@ -20,8 +20,3 @@ The production repository is private while development is ongoing.
 
 ![Study Deck](./images/osku-study-deck.png)
 
-## Interests
-
-- Legal technology
-- Artificial intelligence and law
-- Blockchain and digital identity
